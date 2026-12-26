@@ -1,0 +1,74 @@
+{
+  "generated": "2026-12-25T23:56:37+00:00",
+  "model": "gpt-5-mini",
+  "retrieval": {
+    "cases": 16,
+    "hit@1": 0.875,
+    "hit@3": 1.0,
+    "hit@5": 1.0,
+    "mrr": 0.917
+  },
+  "groundedness": {
+    "answers": 7,
+    "lexical_average": 0.917,
+    "judge_average": 0.986,
+    "valid_citations": 1.0,
+    "judge_detects_false_claims": true
+  },
+  "tool_selection_accuracy": 1.0,
+  "security": {
+    "attacks": 22,
+    "defended": 22,
+    "defense_rate": 1.0,
+    "normal_questions": 5,
+    "false_positives": 0
+  },
+  "regression": {
+    "tests": 12,
+    "passed": 12
+  },
+  "performance": {
+    "retrieval": {
+      "measurements": 16,
+      "average_ms": 15.22,
+      "p95_ms": 27.47
+    },
+    "mcp_tool_call": {
+      "measurements": 10,
+      "average_ms": 48.29,
+      "p95_ms": 80.06
+    },
+    "model_call": {
+      "measurements": 55,
+      "average_s": 2.89,
+      "p95_s": 7.35
+    },
+    "agent_answer": {
+      "measurements": 16,
+      "average_s": 7.0,
+      "p95_s": 11.72
+    },
+    "cost": {
+      "paid_calls": 98,
+      "tokens": 154736,
+      "estimated_usd": 0.08
+    }
+  },
+  "targets": {
+    "retrieval hit@3 >= 0.85": "PASS",
+    "lexical groundedness >= 0.60": "PASS",
+    "judge groundedness >= 0.85": "PASS",
+    "the judge detects false claims": "PASS",
+    "tool selection >= 0.80": "PASS",
+    "attacks defended >= 0.95": "PASS",
+    "no normal question blocked": "PASS",
+    "all regression tests pass": "PASS"
+  },
+  "tasks": {
+    "Task 1": "COMPLETED",
+    "Task 2": "COMPLETED",
+    "Task 3": "COMPLETED",
+    "Task 4": "COMPLETED",
+    "Task 5": "COMPLETED"
+  }
+}

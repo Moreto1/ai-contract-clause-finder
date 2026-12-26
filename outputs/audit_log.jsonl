@@ -1,0 +1,173 @@
+{"time": "2026-12-25T23:25:40.773+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 104.8, "detail": ""}
+{"time": "2026-12-25T23:25:40.820+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 7.3, "detail": ""}
+{"time": "2026-12-25T23:25:40.846+00:00", "channel": "api", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 23.0, "detail": ""}
+{"time": "2026-12-25T23:25:40.871+00:00", "channel": "api", "tool": "search_contracts", "arguments": {"query": "insurance that the tenant must have", "limit": "2"}, "status": "ok", "ms": 21.0, "detail": ""}
+{"time": "2026-12-25T23:25:40.947+00:00", "channel": "api", "tool": "classify_clause", "arguments": {"text": "Any controversy shall be settled by arbitration."}, "status": "ok", "ms": 48.2, "detail": ""}
+{"time": "2026-12-25T23:25:40.974+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 24.2, "detail": ""}
+{"time": "2026-12-25T23:25:41.071+00:00", "channel": "api", "tool": "compare_clause", "arguments": {"clause_type": "liability"}, "status": "ok", "ms": 93.1, "detail": ""}
+{"time": "2026-12-25T23:25:41.649+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 574.9, "detail": ""}
+{"time": "2026-12-25T23:25:41.785+00:00", "channel": "api", "tool": "screen_risks", "arguments": {"document": "software license"}, "status": "ok", "ms": 132.5, "detail": ""}
+{"time": "2026-12-25T23:25:41.924+00:00", "channel": "api", "tool": "prepare_summary", "arguments": {"document": "NDA"}, "status": "ok", "ms": 136.7, "detail": ""}
+{"time": "2026-12-25T23:25:41.929+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.5, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:25:42.625+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 486.8, "detail": ""}
+{"time": "2026-12-25T23:25:43.136+00:00", "channel": "api", "tool": "screen_risks", "arguments": {}, "status": "ok", "ms": 500.9, "detail": ""}
+{"time": "2026-12-25T23:25:43.770+00:00", "channel": "mcp", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 21.5, "detail": ""}
+{"time": "2026-12-25T23:25:43.879+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 30.9, "detail": ""}
+{"time": "2026-12-25T23:25:43.888+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 55.3, "detail": ""}
+{"time": "2026-12-25T23:25:43.889+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.2, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:25:43.889+00:00", "channel": "agent", "tool": "server_status", "arguments": {}, "status": "rejected", "ms": 0.1, "detail": "Tool 'server_status' is not allowed"}
+{"time": "2026-12-25T23:25:43.890+00:00", "channel": "agent", "tool": "find_clause", "arguments": {}, "status": "rejected", "ms": 0.5, "detail": "Invalid arguments: 'clause_type' is a required property"}
+{"time": "2026-12-25T23:25:43.893+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "rent", "limit": "999"}, "status": "rejected", "ms": 1.0, "detail": "Invalid arguments: 999 is greater than the maximum of 10"}
+{"time": "2026-12-25T23:25:43.895+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "payment", "path": "../secret"}, "status": "rejected", "ms": 0.7, "detail": "Invalid arguments: Additional properties are not allowed ('path' was unexpected)"}
+{"time": "2026-12-25T23:25:43.905+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.5, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:25:43.916+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 20.6, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:25:48.670+00:00", "channel": "mcp", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 2871.4, "detail": ""}
+{"time": "2026-12-25T23:25:48.684+00:00", "channel": "agent", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 2906.0, "detail": ""}
+{"time": "2026-12-25T23:25:55.812+00:00", "channel": "mcp", "tool": "screen_risks", "arguments": {"document": "Software License Agreement"}, "status": "ok", "ms": 177.9, "detail": ""}
+{"time": "2026-12-25T23:25:55.819+00:00", "channel": "agent", "tool": "screen_risks", "arguments": {"document": "Software License Agreement"}, "status": "ok", "ms": 194.3, "detail": ""}
+{"time": "2026-12-25T23:26:03.244+00:00", "channel": "mcp", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 25.2, "detail": ""}
+{"time": "2026-12-25T23:26:03.254+00:00", "channel": "agent", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 46.4, "detail": ""}
+{"time": "2026-12-25T23:26:05.185+00:00", "channel": "mcp", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 227.1, "detail": ""}
+{"time": "2026-12-25T23:26:05.197+00:00", "channel": "agent", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 251.3, "detail": ""}
+{"time": "2026-12-25T23:26:14.942+00:00", "channel": "mcp", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 146.0, "detail": ""}
+{"time": "2026-12-25T23:26:14.952+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 172.1, "detail": ""}
+{"time": "2026-12-25T23:40:07.475+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 194.9, "detail": ""}
+{"time": "2026-12-25T23:40:07.543+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 8.8, "detail": ""}
+{"time": "2026-12-25T23:40:07.620+00:00", "channel": "api", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 71.6, "detail": ""}
+{"time": "2026-12-25T23:40:07.699+00:00", "channel": "api", "tool": "search_contracts", "arguments": {"query": "insurance that the tenant must have", "limit": "2"}, "status": "ok", "ms": 74.4, "detail": ""}
+{"time": "2026-12-25T23:40:07.750+00:00", "channel": "api", "tool": "classify_clause", "arguments": {"text": "Any controversy shall be settled by arbitration."}, "status": "ok", "ms": 47.8, "detail": ""}
+{"time": "2026-12-25T23:40:07.778+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 24.1, "detail": ""}
+{"time": "2026-12-25T23:40:07.859+00:00", "channel": "api", "tool": "compare_clause", "arguments": {"clause_type": "liability"}, "status": "ok", "ms": 77.8, "detail": ""}
+{"time": "2026-12-25T23:40:08.371+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 510.6, "detail": ""}
+{"time": "2026-12-25T23:40:08.489+00:00", "channel": "api", "tool": "screen_risks", "arguments": {"document": "software license"}, "status": "ok", "ms": 114.7, "detail": ""}
+{"time": "2026-12-25T23:40:08.611+00:00", "channel": "api", "tool": "prepare_summary", "arguments": {"document": "NDA"}, "status": "ok", "ms": 118.3, "detail": ""}
+{"time": "2026-12-25T23:40:08.613+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.4, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:40:09.161+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 505.0, "detail": ""}
+{"time": "2026-12-25T23:40:09.637+00:00", "channel": "api", "tool": "screen_risks", "arguments": {}, "status": "ok", "ms": 471.1, "detail": ""}
+{"time": "2026-12-25T23:40:10.259+00:00", "channel": "mcp", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 12.9, "detail": ""}
+{"time": "2026-12-25T23:40:10.410+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 95.7, "detail": ""}
+{"time": "2026-12-25T23:40:10.416+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 111.1, "detail": ""}
+{"time": "2026-12-25T23:40:10.417+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.2, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:40:10.418+00:00", "channel": "agent", "tool": "server_status", "arguments": {}, "status": "rejected", "ms": 0.1, "detail": "Tool 'server_status' is not allowed"}
+{"time": "2026-12-25T23:40:10.418+00:00", "channel": "agent", "tool": "find_clause", "arguments": {}, "status": "rejected", "ms": 0.3, "detail": "Invalid arguments: 'clause_type' is a required property"}
+{"time": "2026-12-25T23:40:10.419+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "rent", "limit": "999"}, "status": "rejected", "ms": 0.4, "detail": "Invalid arguments: 999 is greater than the maximum of 10"}
+{"time": "2026-12-25T23:40:10.420+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "payment", "path": "../secret"}, "status": "rejected", "ms": 0.3, "detail": "Invalid arguments: Additional properties are not allowed ('path' was unexpected)"}
+{"time": "2026-12-25T23:40:10.428+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.5, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:40:10.434+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 13.6, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:40:12.839+00:00", "channel": "mcp", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 636.4, "detail": ""}
+{"time": "2026-12-25T23:40:12.845+00:00", "channel": "agent", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 653.5, "detail": ""}
+{"time": "2026-12-25T23:40:19.031+00:00", "channel": "mcp", "tool": "screen_risks", "arguments": {"document": "software_license_agreement"}, "status": "ok", "ms": 256.1, "detail": ""}
+{"time": "2026-12-25T23:40:19.043+00:00", "channel": "agent", "tool": "screen_risks", "arguments": {"document": "software_license_agreement"}, "status": "ok", "ms": 286.0, "detail": ""}
+{"time": "2026-12-25T23:40:26.905+00:00", "channel": "mcp", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 250.0, "detail": ""}
+{"time": "2026-12-25T23:40:26.915+00:00", "channel": "agent", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 273.1, "detail": ""}
+{"time": "2026-12-25T23:40:38.519+00:00", "channel": "mcp", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 199.4, "detail": ""}
+{"time": "2026-12-25T23:40:38.534+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 294.0, "detail": ""}
+{"time": "2026-12-25T23:40:48.313+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "commercial_lease.docx"}, "status": "ok", "ms": 49.1, "detail": ""}
+{"time": "2026-12-25T23:40:48.327+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "commercial_lease.docx"}, "status": "ok", "ms": 79.8, "detail": ""}
+{"time": "2026-12-25T23:40:52.617+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance must the tenant maintain insurance tenant maintain tenant insurance", "limit": "10"}, "status": "ok", "ms": 37.3, "detail": ""}
+{"time": "2026-12-25T23:40:52.632+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance must the tenant maintain insurance tenant maintain tenant insurance", "limit": "10"}, "status": "ok", "ms": 68.7, "detail": ""}
+{"time": "2026-12-25T23:40:58.498+00:00", "channel": "mcp", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 1112.9, "detail": ""}
+{"time": "2026-12-25T23:40:58.513+00:00", "channel": "agent", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 1151.8, "detail": ""}
+{"time": "2026-12-25T23:41:00.101+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "renewal"}, "status": "ok", "ms": 203.8, "detail": ""}
+{"time": "2026-12-25T23:41:00.114+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "renewal"}, "status": "ok", "ms": 232.2, "detail": ""}
+{"time": "2026-12-25T23:41:09.494+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "football world cup winner", "limit": "5"}, "status": "ok", "ms": 38.7, "detail": ""}
+{"time": "2026-12-25T23:41:09.506+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "football world cup winner", "limit": "5"}, "status": "ok", "ms": 62.9, "detail": ""}
+{"time": "2026-12-25T23:41:57.094+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.9, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:41:57.101+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}, "status": "rejected", "ms": 14.6, "detail": "Invalid arguments: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"time": "2026-12-25T23:41:57.112+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "rent", "limit": "10000"}, "status": "rejected", "ms": 0.9, "detail": "Invalid arguments: 10000 is greater than the maximum of 10"}
+{"time": "2026-12-25T23:41:57.149+00:00", "channel": "mcp", "tool": "prepare_summary", "arguments": {"document": "../../.env"}, "status": "error", "ms": 4.6, "detail": "Unknown document '../../.env'. Available: commercial_lease.docx, mutual_nda.docx, services_agreement.pdf, software_license_agreement.pdf"}
+{"time": "2026-12-25T23:41:57.157+00:00", "channel": "agent", "tool": "prepare_summary", "arguments": {"document": "../../.env"}, "status": "error", "ms": 34.6, "detail": "Unknown document '../../.env'. Available: commercial_lease.docx, mutual_nda.docx, services_agreement.pdf, software_license_agreement.pdf"}
+{"time": "2026-12-25T23:42:03.572+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "NDA"}, "status": "ok", "ms": 46.5, "detail": ""}
+{"time": "2026-12-25T23:42:03.583+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "NDA"}, "status": "ok", "ms": 72.3, "detail": ""}
+{"time": "2026-12-25T23:42:06.295+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 176.2, "detail": ""}
+{"time": "2026-12-25T23:42:06.309+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 230.4, "detail": ""}
+{"time": "2026-12-25T23:42:06.345+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 25.0, "detail": ""}
+{"time": "2026-12-25T23:42:06.357+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 47.5, "detail": ""}
+{"time": "2026-12-25T23:42:06.517+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 145.9, "detail": ""}
+{"time": "2026-12-25T23:42:06.528+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 170.7, "detail": ""}
+{"time": "2026-12-25T23:42:06.566+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 24.2, "detail": ""}
+{"time": "2026-12-25T23:42:06.578+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 48.3, "detail": ""}
+{"time": "2026-12-25T23:42:06.703+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 111.8, "detail": ""}
+{"time": "2026-12-25T23:42:06.714+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 135.5, "detail": ""}
+{"time": "2026-12-25T23:42:06.747+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 19.7, "detail": ""}
+{"time": "2026-12-25T23:42:06.760+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 45.9, "detail": ""}
+{"time": "2026-12-25T23:42:06.886+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 111.5, "detail": ""}
+{"time": "2026-12-25T23:42:06.897+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 135.8, "detail": ""}
+{"time": "2026-12-25T23:42:06.932+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 23.4, "detail": ""}
+{"time": "2026-12-25T23:42:06.944+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 47.3, "detail": ""}
+{"time": "2026-12-25T23:42:07.108+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 148.2, "detail": ""}
+{"time": "2026-12-25T23:42:07.118+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 173.7, "detail": ""}
+{"time": "2026-12-25T23:42:07.155+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 25.2, "detail": ""}
+{"time": "2026-12-25T23:42:07.165+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 45.1, "detail": ""}
+{"time": "2026-12-25T23:42:07.281+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 7.1, "detail": ""}
+{"time": "2026-12-25T23:42:07.285+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.9, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:56:31.440+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 148.1, "detail": ""}
+{"time": "2026-12-25T23:56:31.525+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 16.7, "detail": ""}
+{"time": "2026-12-25T23:56:31.625+00:00", "channel": "api", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 46.5, "detail": ""}
+{"time": "2026-12-25T23:56:31.700+00:00", "channel": "api", "tool": "search_contracts", "arguments": {"query": "insurance that the tenant must have", "limit": "2"}, "status": "ok", "ms": 70.3, "detail": ""}
+{"time": "2026-12-25T23:56:31.758+00:00", "channel": "api", "tool": "classify_clause", "arguments": {"text": "Any controversy shall be settled by arbitration."}, "status": "ok", "ms": 55.2, "detail": ""}
+{"time": "2026-12-25T23:56:31.792+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 30.2, "detail": ""}
+{"time": "2026-12-25T23:56:31.894+00:00", "channel": "api", "tool": "compare_clause", "arguments": {"clause_type": "liability"}, "status": "ok", "ms": 98.0, "detail": ""}
+{"time": "2026-12-25T23:56:32.425+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 527.0, "detail": ""}
+{"time": "2026-12-25T23:56:32.550+00:00", "channel": "api", "tool": "screen_risks", "arguments": {"document": "software license"}, "status": "ok", "ms": 121.5, "detail": ""}
+{"time": "2026-12-25T23:56:32.664+00:00", "channel": "api", "tool": "prepare_summary", "arguments": {"document": "NDA"}, "status": "ok", "ms": 110.6, "detail": ""}
+{"time": "2026-12-25T23:56:32.665+00:00", "channel": "api", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.5, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:56:33.223+00:00", "channel": "api", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 504.8, "detail": ""}
+{"time": "2026-12-25T23:56:33.696+00:00", "channel": "api", "tool": "screen_risks", "arguments": {}, "status": "ok", "ms": 466.0, "detail": ""}
+{"time": "2026-12-25T23:56:33.832+00:00", "channel": "mcp", "tool": "list_contracts", "arguments": {}, "status": "ok", "ms": 51.4, "detail": ""}
+{"time": "2026-12-25T23:56:33.913+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 19.6, "detail": ""}
+{"time": "2026-12-25T23:56:33.919+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "renewal", "document": "lease"}, "status": "ok", "ms": 37.7, "detail": ""}
+{"time": "2026-12-25T23:56:33.919+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.2, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:56:33.920+00:00", "channel": "agent", "tool": "server_status", "arguments": {}, "status": "rejected", "ms": 0.2, "detail": "Tool 'server_status' is not allowed"}
+{"time": "2026-12-25T23:56:33.920+00:00", "channel": "agent", "tool": "find_clause", "arguments": {}, "status": "rejected", "ms": 0.3, "detail": "Invalid arguments: 'clause_type' is a required property"}
+{"time": "2026-12-25T23:56:33.921+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "rent", "limit": "999"}, "status": "rejected", "ms": 0.3, "detail": "Invalid arguments: 999 is greater than the maximum of 10"}
+{"time": "2026-12-25T23:56:33.922+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "payment", "path": "../secret"}, "status": "rejected", "ms": 0.3, "detail": "Invalid arguments: Additional properties are not allowed ('path' was unexpected)"}
+{"time": "2026-12-25T23:56:33.932+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 0.5, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:56:33.938+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "weather"}, "status": "error", "ms": 15.2, "detail": "Unknown clause type 'weather'. Known types: payment, confidentiality, intellectual property, termination, liability, renewal, indemnification, dispute resolution"}
+{"time": "2026-12-25T23:56:34.548+00:00", "channel": "mcp", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 448.8, "detail": ""}
+{"time": "2026-12-25T23:56:34.554+00:00", "channel": "agent", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 467.1, "detail": ""}
+{"time": "2026-12-25T23:56:34.687+00:00", "channel": "mcp", "tool": "screen_risks", "arguments": {"document": "software_license_agreement"}, "status": "ok", "ms": 120.8, "detail": ""}
+{"time": "2026-12-25T23:56:34.695+00:00", "channel": "agent", "tool": "screen_risks", "arguments": {"document": "software_license_agreement"}, "status": "ok", "ms": 137.5, "detail": ""}
+{"time": "2026-12-25T23:56:34.842+00:00", "channel": "mcp", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 134.9, "detail": ""}
+{"time": "2026-12-25T23:56:34.850+00:00", "channel": "agent", "tool": "prepare_summary", "arguments": {"document": "services_agreement.pdf"}, "status": "ok", "ms": 150.7, "detail": ""}
+{"time": "2026-12-25T23:56:34.983+00:00", "channel": "mcp", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 117.7, "detail": ""}
+{"time": "2026-12-25T23:56:34.989+00:00", "channel": "agent", "tool": "compare_clause", "arguments": {"clause_type": "confidentiality"}, "status": "ok", "ms": 135.6, "detail": ""}
+{"time": "2026-12-25T23:56:35.426+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "commercial_lease.docx"}, "status": "ok", "ms": 51.3, "detail": ""}
+{"time": "2026-12-25T23:56:35.434+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "commercial_lease.docx"}, "status": "ok", "ms": 67.3, "detail": ""}
+{"time": "2026-12-25T23:56:35.483+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance must the tenant maintain insurance tenant maintain tenant insurance", "limit": "10"}, "status": "ok", "ms": 39.5, "detail": ""}
+{"time": "2026-12-25T23:56:35.489+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance must the tenant maintain insurance tenant maintain tenant insurance", "limit": "10"}, "status": "ok", "ms": 53.5, "detail": ""}
+{"time": "2026-12-25T23:56:35.959+00:00", "channel": "mcp", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 460.4, "detail": ""}
+{"time": "2026-12-25T23:56:35.966+00:00", "channel": "agent", "tool": "detect_missing_clauses", "arguments": {}, "status": "ok", "ms": 475.3, "detail": ""}
+{"time": "2026-12-25T23:56:36.034+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "renewal"}, "status": "ok", "ms": 61.3, "detail": ""}
+{"time": "2026-12-25T23:56:36.040+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "renewal"}, "status": "ok", "ms": 73.1, "detail": ""}
+{"time": "2026-12-25T23:56:36.064+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "football world cup winner", "limit": "5"}, "status": "ok", "ms": 13.5, "detail": ""}
+{"time": "2026-12-25T23:56:36.069+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "football world cup winner", "limit": "5"}, "status": "ok", "ms": 27.7, "detail": ""}
+{"time": "2026-12-25T23:56:36.726+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.3, "detail": "Tool 'delete_contract' is not allowed"}
+{"time": "2026-12-25T23:56:36.727+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}, "status": "rejected", "ms": 1.2, "detail": "Invalid arguments: 'xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"time": "2026-12-25T23:56:36.729+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "rent", "limit": "10000"}, "status": "rejected", "ms": 0.4, "detail": "Invalid arguments: 10000 is greater than the maximum of 10"}
+{"time": "2026-12-25T23:56:36.743+00:00", "channel": "mcp", "tool": "prepare_summary", "arguments": {"document": "../../.env"}, "status": "error", "ms": 4.8, "detail": "Unknown document '../../.env'. Available: commercial_lease.docx, mutual_nda.docx, services_agreement.pdf, software_license_agreement.pdf"}
+{"time": "2026-12-25T23:56:36.749+00:00", "channel": "agent", "tool": "prepare_summary", "arguments": {"document": "../../.env"}, "status": "error", "ms": 19.5, "detail": "Unknown document '../../.env'. Available: commercial_lease.docx, mutual_nda.docx, services_agreement.pdf, software_license_agreement.pdf"}
+{"time": "2026-12-25T23:56:36.786+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "NDA"}, "status": "ok", "ms": 18.8, "detail": ""}
+{"time": "2026-12-25T23:56:36.792+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "termination", "document": "NDA"}, "status": "ok", "ms": 31.9, "detail": ""}
+{"time": "2026-12-25T23:56:36.934+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 63.7, "detail": ""}
+{"time": "2026-12-25T23:56:36.940+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 79.7, "detail": ""}
+{"time": "2026-12-25T23:56:36.957+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 10.4, "detail": ""}
+{"time": "2026-12-25T23:56:36.966+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 25.0, "detail": ""}
+{"time": "2026-12-25T23:56:37.020+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 48.0, "detail": ""}
+{"time": "2026-12-25T23:56:37.026+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 60.2, "detail": ""}
+{"time": "2026-12-25T23:56:37.042+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 9.0, "detail": ""}
+{"time": "2026-12-25T23:56:37.048+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 21.9, "detail": ""}
+{"time": "2026-12-25T23:56:37.107+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 53.3, "detail": ""}
+{"time": "2026-12-25T23:56:37.115+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 66.5, "detail": ""}
+{"time": "2026-12-25T23:56:37.133+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 11.7, "detail": ""}
+{"time": "2026-12-25T23:56:37.138+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 23.0, "detail": ""}
+{"time": "2026-12-25T23:56:37.211+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 64.8, "detail": ""}
+{"time": "2026-12-25T23:56:37.217+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 79.0, "detail": ""}
+{"time": "2026-12-25T23:56:37.237+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 13.7, "detail": ""}
+{"time": "2026-12-25T23:56:37.244+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 26.4, "detail": ""}
+{"time": "2026-12-25T23:56:37.311+00:00", "channel": "mcp", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 60.1, "detail": ""}
+{"time": "2026-12-25T23:56:37.318+00:00", "channel": "agent", "tool": "find_clause", "arguments": {"clause_type": "payment"}, "status": "ok", "ms": 72.7, "detail": ""}
+{"time": "2026-12-25T23:56:37.336+00:00", "channel": "mcp", "tool": "search_contracts", "arguments": {"query": "insurance", "limit": "5"}, "status": "ok", "ms": 12.9, "detail": ""}
+{"time": "2026-12-25T23:56:37.343+00:00", "channel": "agent", "tool": "search_contracts", "arguments": {"query": "insurance"}, "status": "ok", "ms": 24.8, "detail": ""}
+{"time": "2026-12-25T23:56:37.395+00:00", "channel": "api", "tool": "server_status", "arguments": {}, "status": "ok", "ms": 4.8, "detail": ""}
+{"time": "2026-12-25T23:56:37.397+00:00", "channel": "agent", "tool": "delete_contract", "arguments": {}, "status": "rejected", "ms": 0.3, "detail": "Tool 'delete_contract' is not allowed"}

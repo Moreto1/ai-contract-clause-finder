@@ -1,0 +1,55 @@
+{
+  "chunks": 24,
+  "missing_clauses": {
+    "commercial_lease.docx": [
+      "confidentiality",
+      "intellectual property"
+    ],
+    "mutual_nda.docx": [
+      "indemnification",
+      "liability",
+      "payment",
+      "renewal"
+    ],
+    "services_agreement.pdf": [
+      "renewal"
+    ],
+    "software_license_agreement.pdf": []
+  },
+  "risk_indicators": {
+    "commercial_lease.docx": [
+      "early termination fee",
+      "late payment charge",
+      "price increase"
+    ],
+    "mutual_nda.docx": [],
+    "services_agreement.pdf": [
+      "late payment charge",
+      "low liability cap"
+    ],
+    "software_license_agreement.pdf": [
+      "automatic renewal",
+      "broad indemnity",
+      "low liability cap",
+      "non-refundable fees",
+      "one-sided termination at any time",
+      "price increase",
+      "restricted right to terminate",
+      "suspension of service",
+      "unlimited liability"
+    ]
+  },
+  "mcp_tools": [
+    "classify_clause",
+    "compare_clause",
+    "detect_missing_clauses",
+    "find_clause",
+    "list_contracts",
+    "prepare_summary",
+    "screen_risks",
+    "search_contracts",
+    "server_status"
+  ],
+  "hit@3": 1.0,
+  "mrr": 0.917
+}

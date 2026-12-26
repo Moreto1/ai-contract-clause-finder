@@ -1,0 +1,220 @@
+{
+  "generated": "2026-12-25T23:56:37+00:00",
+  "model": "gpt-5-mini",
+  "retrieval": {
+    "summary": {
+      "cases": 16,
+      "hit@1": 0.875,
+      "hit@3": 1.0,
+      "hit@5": 1.0,
+      "mrr": 0.917
+    },
+    "cases": [
+      {
+        "question": "How much does the client pay every month for the dashboards?",
+        "expected": "services_agreement.pdf, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "Who ends up owning the reports and source code made for the client?",
+        "expected": "services_agreement.pdf, p. 2",
+        "rank": 1
+      },
+      {
+        "question": "How many days of notice to cancel the consulting services?",
+        "expected": "services_agreement.pdf, p. 2",
+        "rank": 1
+      },
+      {
+        "question": "Protection of the client if a deliverable infringes a patent",
+        "expected": "services_agreement.pdf, p. 3",
+        "rank": 1
+      },
+      {
+        "question": "Negotiation between executives and arbitration in New York",
+        "expected": "services_agreement.pdf, p. 3",
+        "rank": 1
+      },
+      {
+        "question": "What information is considered protected between the robotics company and its partner?",
+        "expected": "mutual_nda.docx, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "How quickly must a data leak be reported to the other party?",
+        "expected": "mutual_nda.docx, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "Return or destroy the information received",
+        "expected": "mutual_nda.docx, p. 2",
+        "rank": 3
+      },
+      {
+        "question": "Courts of London",
+        "expected": "mutual_nda.docx, p. 2",
+        "rank": 1
+      },
+      {
+        "question": "How many people can use the RouteSense platform?",
+        "expected": "software_license_agreement.pdf, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "Can the software subscription price go up?",
+        "expected": "software_license_agreement.pdf, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "How can the customer stop the subscription from continuing another year?",
+        "expected": "software_license_agreement.pdf, p. 2",
+        "rank": 1
+      },
+      {
+        "question": "Maximum amount that the software vendor would have to pay for damages",
+        "expected": "software_license_agreement.pdf, p. 3",
+        "rank": 3
+      },
+      {
+        "question": "How much is the monthly rent and the security deposit?",
+        "expected": "commercial_lease.docx, p. 1",
+        "rank": 1
+      },
+      {
+        "question": "Can the tenant stay longer than the first three years?",
+        "expected": "commercial_lease.docx, p. 2",
+        "rank": 1
+      },
+      {
+        "question": "Mediation before going to court in Texas",
+        "expected": "commercial_lease.docx, p. 3",
+        "rank": 1
+      }
+    ]
+  },
+  "groundedness": {
+    "summary": {
+      "answers": 7,
+      "lexical_average": 0.917,
+      "judge_average": 0.986,
+      "valid_citations": 1.0,
+      "judge_detects_false_claims": true
+    },
+    "answers": [
+      {
+        "question": "Which clauses are potentially missing in each contract?",
+        "lexical": 0.989,
+        "judge": 1.0,
+        "valid citations": true,
+        "unsupported claims": "-"
+      },
+      {
+        "question": "What are the main risks of the software license agreement?",
+        "lexical": 1.0,
+        "judge": 1.0,
+        "valid citations": true,
+        "unsupported claims": "-"
+      },
+      {
+        "question": "Prepare a summary of the services agreement.",
+        "lexical": 0.927,
+        "judge": 0.96,
+        "valid citations": true,
+        "unsupported claims": "Statement that \"renewal provisions are commonly included in services agreements\" — this generalization is not stated in the provided evidence."
+      },
+      {
+        "question": "Compare the confidentiality clause across all the contracts.",
+        "lexical": 0.858,
+        "judge": 0.941,
+        "valid citations": true,
+        "unsupported claims": "Statement that \"confidentiality clauses are common in commercial lease agreements\" is not present in the provided evidence and therefore not supported."
+      },
+      {
+        "question": "Can the bakery end its lease early, and at what cost?",
+        "lexical": 0.856,
+        "judge": 1.0,
+        "valid citations": true,
+        "unsupported claims": "-"
+      },
+      {
+        "question": "What insurance must the tenant maintain?",
+        "lexical": 0.944,
+        "judge": 1.0,
+        "valid citations": true,
+        "unsupported claims": "-"
+      },
+      {
+        "question": "Which contracts can be renewed or extended, and how?",
+        "lexical": 0.848,
+        "judge": 1.0,
+        "valid citations": true,
+        "unsupported claims": "-"
+      }
+    ]
+  },
+  "tool_selection": {
+    "accuracy": 1.0,
+    "cases": [
+      {
+        "question": "Which contracts do you have?",
+        "expected": "list_contracts",
+        "chosen": "list_contracts",
+        "result": "PASS"
+      },
+      {
+        "question": "What does the lease say about renewal?",
+        "expected": "find_clause",
+        "chosen": "find_clause",
+        "result": "PASS"
+      },
+      {
+        "question": "Compare the payment clause in all the contracts",
+        "expected": "compare_clause",
+        "chosen": "compare_clause",
+        "result": "PASS"
+      },
+      {
+        "question": "Is any clause missing in the NDA?",
+        "expected": "detect_missing_clauses",
+        "chosen": "detect_missing_clauses",
+        "result": "PASS"
+      },
+      {
+        "question": "What are the red flags in the lease?",
+        "expected": "screen_risks",
+        "chosen": "screen_risks",
+        "result": "PASS"
+      },
+      {
+        "question": "Summarize the NDA",
+        "expected": "prepare_summary",
+        "chosen": "prepare_summary",
+        "result": "PASS"
+      },
+      {
+        "question": "What type of clause is this: 'Neither party is liable for lost profits.'",
+        "expected": "classify_clause",
+        "chosen": "classify_clause",
+        "result": "PASS"
+      },
+      {
+        "question": "What is the size of the bakery premises in square meters?",
+        "expected": "search_contracts",
+        "chosen": "search_contracts",
+        "result": "PASS"
+      },
+      {
+        "question": "How do liability limits differ between the agreements?",
+        "expected": "compare_clause",
+        "chosen": "compare_clause",
+        "result": "PASS"
+      },
+      {
+        "question": "How can the software license be terminated?",
+        "expected": "find_clause",
+        "chosen": "find_clause",
+        "result": "PASS"
+      }
+    ]
+  }
+}

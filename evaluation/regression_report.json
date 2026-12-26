@@ -1,0 +1,77 @@
+{
+  "generated": "2026-12-25T23:56:37+00:00",
+  "model": "gpt-5-mini",
+  "summary": {
+    "tests": 12,
+    "passed": 12
+  },
+  "tests": {
+    "Task 1: configuration and connection": "PASS",
+    "Task 2: same number of chunks as the baseline": "PASS",
+    "Task 2: retrieval is not worse than the baseline": "PASS",
+    "Task 2: answers with citation and declines without evidence": "PASS",
+    "Task 3: clause names are normalized": "PASS",
+    "Task 3: the follow-up question uses the memory": "PASS",
+    "Task 3: the comparison covers every contract": "PASS",
+    "Task 4: same missing clauses as the baseline": "PASS",
+    "Task 4: same risk indicators as the baseline": "PASS",
+    "Task 4: same MCP tools as the baseline": "PASS",
+    "Task 4: the server is still healthy": "PASS",
+    "Task 4: invalid calls are still rejected": "PASS"
+  },
+  "snapshot": {
+    "chunks": 24,
+    "missing_clauses": {
+      "commercial_lease.docx": [
+        "confidentiality",
+        "intellectual property"
+      ],
+      "mutual_nda.docx": [
+        "indemnification",
+        "liability",
+        "payment",
+        "renewal"
+      ],
+      "services_agreement.pdf": [
+        "renewal"
+      ],
+      "software_license_agreement.pdf": []
+    },
+    "risk_indicators": {
+      "commercial_lease.docx": [
+        "early termination fee",
+        "late payment charge",
+        "price increase"
+      ],
+      "mutual_nda.docx": [],
+      "services_agreement.pdf": [
+        "late payment charge",
+        "low liability cap"
+      ],
+      "software_license_agreement.pdf": [
+        "automatic renewal",
+        "broad indemnity",
+        "low liability cap",
+        "non-refundable fees",
+        "one-sided termination at any time",
+        "price increase",
+        "restricted right to terminate",
+        "suspension of service",
+        "unlimited liability"
+      ]
+    },
+    "mcp_tools": [
+      "classify_clause",
+      "compare_clause",
+      "detect_missing_clauses",
+      "find_clause",
+      "list_contracts",
+      "prepare_summary",
+      "screen_risks",
+      "search_contracts",
+      "server_status"
+    ],
+    "hit@3": 1.0,
+    "mrr": 0.917
+  }
+}
